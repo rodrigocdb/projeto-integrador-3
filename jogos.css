@@ -1,0 +1,90 @@
+:root {
+    --laranja: #ff7300;
+    --azulclaro: #00fff7;
+    --roxo: #8400ff;
+    --verde: #90fe00;
+    --rosa: #ff00a1;
+    --azulescuro: #0019d1;
+}
+
+.conteudo-jogos {
+    padding: clamp(24px, 5vw, 56px) 24px;
+}
+
+.caixa-jogo {
+    width: min(100%, 1150px);
+    margin: 0 auto;
+    padding: 24px;
+    box-sizing: border-box;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.caixa-jogo--catota {
+    background-color: rgba(94, 82, 51, 0.5);
+}
+
+.caixa-jogo + .caixa-jogo {
+    margin-top: 32px;
+}
+
+.projeto-jogo {
+    display: grid;
+    grid-template-columns: minmax(0, 360px) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(24px, 4vw, 48px);
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.projeto-jogo--catota {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 360px);
+}
+
+.logo-jogo {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.texto-jogo {
+    color: white;
+    line-height: 1.6;
+}
+
+.texto-jogo p {
+    margin: 0 0 16px;
+    font-family: "lores-12", sans-serif;
+}
+
+.texto-jogo p:last-child {
+    margin-bottom: 0;
+}
+
+.texto-jogo a {
+    color: var(--azulclaro);
+}
+
+.embed-jogo {
+    display: block;
+    width: 100%;
+    max-width: 552px;
+    height: 167px;
+    margin: 32px auto 0;
+    border: 0;
+}
+
+@media (max-width: 760px) {
+    .caixa-jogo {
+        padding: 16px;
+    }
+
+    .projeto-jogo {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        max-width: 560px;
+    }
+
+    .logo-jogo {
+        max-width: 320px;
+    }
+}

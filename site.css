@@ -1,0 +1,217 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-image: url("fundinho png.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.nav {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 20px 24px 0;
+    box-sizing: border-box;
+    gap: 24px;
+}
+
+.nav-logo {
+    position: absolute;
+    left: 100px;
+    top: 5px;
+    width: 150px;
+    height: auto;
+    transition: transform 300ms ease;
+}
+
+.nav-logo:hover {
+    transform: rotate(8deg) scale(1.05);
+}
+
+.nav a {
+    font-family: "comrade", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    text-decoration: none;
+    text-align: center;
+    color: white;
+    border: 10px solid var(--roxo);
+    -webkit-text-stroke: 5px black;
+    paint-order: stroke fill;
+    transition: border-color 250ms ease, transform 250ms ease, box-shadow 250ms ease;
+}
+
+.nav a:hover {
+    transform: scale(1.08) rotate(-2deg);
+    box-shadow: 5px 5px 0 black;
+}
+
+.nav a:nth-of-type(1) {
+    border-color: var(--laranja);
+    background: var(--laranja);
+}
+
+.nav a:nth-of-type(2) {
+    border-color: var(--azulclaro);
+    background: var(--azulclaro);
+}
+
+.nav a:nth-of-type(3) {
+    border-color: var(--roxo);
+    background: var(--roxo);
+}
+
+.nav a:nth-of-type(4) {
+    border-color: var(--verde);
+    background: var(--verde);
+}
+
+.nav a:nth-of-type(5) {
+    border-color: var(--rosa);
+    background: var(--rosa);
+}
+
+.nav a:nth-of-type(6) {
+    border-color: var(--azulescuro);
+    background: var(--azulescuro);
+}
+
+.rodape {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    margin: 0;
+    padding: 90px 24px 20px;
+    box-sizing: border-box;
+    gap: 24px;
+    font-family: "lores-12", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: white;
+    text-align: center;
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    clip-path: polygon(0 0, 100% 50px, 100% 100%, 0 100%);
+}
+
+.rodape::before {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background: var(--laranja);
+    clip-path: polygon(0 35px, 100% 85px, 100% 100%, 0 100%);
+    content: "";
+    pointer-events: none;
+}
+
+.rodape-linha {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    width: 100%;
+    height: 81px;
+    pointer-events: none;
+}
+
+.rodape-linha--rosa {
+    background: var(--rosa);
+    clip-path: polygon(0 0, 100% 50px, 100% 53px, 0 3px);
+}
+
+.rodape-linha--verde {
+    top: 11px;
+    background: var(--verde);
+    clip-path: polygon(0 0, 100% 50px, 100% 55px, 0 5px);
+}
+
+.rodape-linha--azulclaro {
+    top: 24px;
+    background: var(--azulclaro);
+    clip-path: polygon(0 0, 100% 50px, 100% 57px, 0 7px);
+}
+
+.rodape p {
+    position: relative;
+    z-index: 2;
+    margin: 0;
+}
+
+.rodape-topo {
+    position: relative;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.rodape-topo-icone {
+    display: block;
+    width: 50px;
+    height: 50px;
+    background-color: var(--azulescuro);
+    -webkit-mask: url("circle-up-solid-full.svg") center / contain no-repeat;
+    mask: url("circle-up-solid-full.svg") center / contain no-repeat;
+}
+
+@media (max-width: 1100px) {
+    .nav {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .nav-logo {
+        position: static;
+        flex: 0 0 150px;
+    }
+
+    .nav a {
+        flex: 0 1 auto;
+    }
+}
+
+@media (max-width: 700px) {
+    .nav {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: stretch;
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .nav-logo {
+        grid-column: 1 / -1;
+        justify-self: center;
+        width: 120px;
+    }
+
+    .nav a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 0;
+        min-height: 56px;
+        padding: 6px 8px;
+        box-sizing: border-box;
+        border-width: 6px;
+        -webkit-text-stroke: 3px black;
+        font-size: clamp(12px, 3.5vw, 18px);
+        overflow-wrap: break-word;
+    }
+
+    .rodape {
+        padding: 90px 12px 16px;
+    }
+}
+
+@media (max-width: 380px) {
+    .nav {
+        grid-template-columns: 1fr;
+    }
+}

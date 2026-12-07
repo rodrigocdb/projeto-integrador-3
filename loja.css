@@ -1,0 +1,218 @@
+:root {
+    --laranja: #ff7300;
+    --azulclaro: #00fff7;
+    --roxo: #8400ff;
+    --verde: #90fe00;
+    --rosa: #ff00a1;
+    --azulescuro: #0019d1;
+}
+
+#topo {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+#topo .rodape {
+    margin-top: auto;
+}
+
+.conteudo-loja {
+    display: flex;
+    justify-content: center;
+    padding: 60px 24px;
+}
+
+.caixa-loja {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    width: min(1000px, 100%);
+    padding: 24px 24px 72px;
+    box-sizing: border-box;
+    background: var(--azulclaro);
+    border: 0;
+}
+
+.caixa-loja img {
+    width: 30%;
+    height: 260px;
+    object-fit: contain;
+}
+
+.perfil-loja {
+    position: relative;
+    width: 30%;
+    height: auto;
+    aspect-ratio: 1;
+}
+
+.perfil-loja img {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.perfil-loja::after {
+    position: absolute;
+    inset: 0;
+    background: url("perfil_mockup.png") center / cover no-repeat;
+    content: "";
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 200ms ease;
+}
+
+.perfil-loja:hover::after {
+    opacity: 1;
+}
+
+.perfil-loja p {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    width: 100%;
+    margin: 8px 0 0;
+    font-family: "comrade", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 20px;
+    text-align: left;
+    color: var(--roxo);
+}
+
+.kamen-rider-loja {
+    position: relative;
+    width: 30%;
+    height: auto;
+    aspect-ratio: 1;
+}
+
+.kamen-rider-loja img {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.kamen-rider-loja::after {
+    position: absolute;
+    inset: 0;
+    background: url("Kamen Rider_mockup.png") center / cover no-repeat;
+    content: "";
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 200ms ease;
+}
+
+.kamen-rider-loja:hover::after {
+    opacity: 1;
+}
+
+.kamen-rider-loja p {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    width: 100%;
+    margin: 8px 0 0;
+    font-family: "comrade", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 20px;
+    text-align: left;
+    color: var(--roxo);
+}
+
+.mario-zombie-loja {
+    position: relative;
+    width: 30%;
+    height: 260px;
+}
+
+.mario-zombie-loja img {
+    width: 100%;
+    height: 260px;
+}
+
+.mario-zombie-loja::after {
+    position: absolute;
+    inset: 0;
+    background: url("mario zombie_mockup.png") center / cover no-repeat;
+    content: "";
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 200ms ease;
+}
+
+.mario-zombie-loja:hover::after {
+    opacity: 1;
+}
+
+.mario-zombie-loja p {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    width: 100%;
+    margin: 8px 0 0;
+    font-family: "comrade", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 20px;
+    text-align: left;
+    color: var(--roxo);
+}
+
+.preco-loja {
+    display: block;
+    width: fit-content;
+    margin: 4px 0 0 auto;
+    padding: 6px 10px;
+    box-sizing: border-box;
+    background: var(--verde);
+    color: var(--rosa);
+    font-family: "comrade", sans-serif;
+    font-size: 20px;
+    line-height: 1;
+    text-align: right;
+}
+
+@media (max-width: 700px) {
+    .conteudo-loja {
+        padding: 40px 12px;
+    }
+
+    .caixa-loja {
+        gap: 8px;
+        padding: 12px 12px 48px;
+    }
+
+    .caixa-loja img {
+        width: 31%;
+        height: auto;
+    }
+
+    .perfil-loja {
+        height: auto;
+    }
+
+    .kamen-rider-loja {
+        height: auto;
+    }
+
+    .mario-zombie-loja {
+        height: auto;
+    }
+
+    .mario-zombie-loja img {
+        height: auto;
+    }
+}
