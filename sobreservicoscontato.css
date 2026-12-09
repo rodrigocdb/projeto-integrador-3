@@ -7,8 +7,14 @@
     --azulescuro: #0019d1;
 }
 
+body {
+    display: flex;
+    flex-direction: column;
+}
+
 .sobre-conteudo {
     display: flex;
+    flex: 1;
     flex-wrap: wrap;
     justify-content: center;
     align-items: flex-start;

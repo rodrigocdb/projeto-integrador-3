@@ -190,6 +190,25 @@ body {
     height: 28px;
 }
 
+.destaque-ilustra-galeria {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+    width: 100%;
+}
+
+.destaque-ilustra-galeria a {
+    display: block;
+    width: 100%;
+}
+
+.destaque-ilustra-galeria img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
 .painkillers-divisor {
     width: min(90%, 700px);
     height: 4px;
@@ -304,8 +323,25 @@ body {
         margin: 40px auto;
     }
 
+    .destaque-ilustra h1,
+    .destaque-painkillers h1 {
+        width: calc(100% - 108px);
+        margin: 0 0 20px 108px;
+        box-sizing: border-box;
+    }
+
     .destaque-ilustra-caixa {
         padding: 12px;
+    }
+
+    .destaque-ilustra-logo,
+    .destaque-painkillers-logo {
+        top: 16px;
+        left: 16px;
+        width: 96px;
+        height: 96px;
+        transform: none;
+        z-index: 2;
     }
 
     .painkillers-divisor {
@@ -321,8 +357,8 @@ body {
     }
 
     .destaque-painkillers-logo {
-        width: 90px;
-        height: 90px;
+        width: 96px;
+        height: 96px;
     }
 
     .destaque-painkillers-imagem {

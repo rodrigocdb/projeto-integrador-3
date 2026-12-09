@@ -1,0 +1,341 @@
+:root {
+    --laranja: #ff7300;
+    --azulclaro: #00fff7;
+    --roxo: #8400ff;
+    --verde: #90fe00;
+    --rosa: #ff00a1;
+    --azulescuro: #0019d1;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "lores-12", sans-serif;
+    background-color: #000;
+    color: #fff;
+}
+
+.banner {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url("https://via.placeholder.com/1920x1080") no-repeat center center/cover;
+    z-index: 1;
+    mask-image: url("https://via.placeholder.com/1920x1080/ffffff/");
+    -webkit-mask-image: url("https://via.placeholder.com/1920x1080/ffffff/");
+}
+
+.banner-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+}
+
+.banner h1 {
+    font-size: 48px;
+    margin: 0 0 20px;
+    color: var(--azulclaro);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.banner p {
+    font-size: 18px;
+    margin: 0 0 30px;
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.banner a {
+    display: inline-block;
+    padding: 12px 24px;
+    background: var(--laranja);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+
+.banner a:hover {
+    background: var(--verde);
+}
+
+.blog-banner {
+    position: relative;
+    width: min(90%, 700px);
+    aspect-ratio: 1260 / 450;
+    margin: 40px auto 0;
+    display: block;
+}
+
+.blog-banner::before {
+    position: absolute;
+    inset: 0;
+    background: url("FIRION.png") center 35% / cover no-repeat;
+    -webkit-mask: url("banner.png") center / contain no-repeat;
+    mask: url("banner.png") center / contain no-repeat;
+    content: "";
+}
+
+.blog-banner-texto {
+    position: absolute;
+    top: 3%;
+    left: 4%;
+    z-index: 2;
+    color: var(--rosa);
+    font-family: "comrade", sans-serif;
+    font-size: clamp(16px, 3vw, 28px);
+    line-height: 1.15;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.destaque-ilustra {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: min(90%, 700px);
+    margin: 70px auto;
+}
+
+.destaque-ilustra h1 {
+    margin: 0 0 20px 50px;
+    color: var(--azulclaro);
+    font-family: "comrade", sans-serif;
+    font-size: clamp(24px, 4vw, 36px);
+    text-align: left;
+}
+
+.destaque-ilustra-caixa {
+    position: relative;
+    width: 100%;
+    padding: 24px;
+    box-sizing: border-box;
+    background: rgba(132, 0, 255, 0.5);
+}
+
+.destaque-ilustra-logo {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    width: 120px;
+    height: 120px;
+    transform: translate(-50%, -50%);
+}
+
+.destaque-ilustra-logo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    animation: girar 20s linear infinite;
+}
+
+.destaque-ilustra-logo-texto {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--verde);
+    font-family: "comrade", sans-serif;
+    font-size: 14px;
+    line-height: 1.15;
+    text-align: center;
+    pointer-events: none;
+}
+
+.destaque-ilustra-caixa>img:not(.destaque-ilustra-logo) {
+    display: block;
+    width: 50%;
+    height: auto;
+    margin: 0 auto;
+}
+
+.destaque-ilustra-texto {
+    margin: 16px 0 0;
+    color: white;
+    font-family: "lores-12", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-align: left;
+}
+
+.destaque-ilustra-icones {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+    width: 100%;
+    margin-top: 16px;
+    cursor: pointer;
+}
+
+.destaque-ilustra-icones img {
+    display: block;
+    width: 28px;
+    height: 28px;
+}
+
+.painkillers-divisor {
+    width: min(90%, 700px);
+    height: 4px;
+    margin: 0 auto 70px;
+    background: var(--rosa);
+}
+
+.destaque-painkillers {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: min(90%, 700px);
+    margin: 0 auto 70px;
+}
+
+.destaque-painkillers-caixa {
+    position: relative;
+    width: 100%;
+    padding: 24px;
+    box-sizing: border-box;
+    background: rgba(132, 0, 255, 0.5);
+}
+
+.destaque-painkillers h1 {
+    margin: 0 0 20px 50px;
+    color: var(--azulclaro);
+    font-family: "comrade", sans-serif;
+    font-size: clamp(24px, 4vw, 36px);
+    text-align: left;
+}
+
+.destaque-painkillers-logo {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    width: 120px;
+    height: 120px;
+    transform: translate(-50%, -50%);
+}
+
+.destaque-painkillers-logo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    animation: girar 20s linear infinite;
+}
+
+.destaque-painkillers-logo-texto {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--verde);
+    font-family: "comrade", sans-serif;
+    font-size: 14px;
+    line-height: 1.15;
+    text-align: center;
+    pointer-events: none;
+}
+
+.destaque-painkillers-imagem {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+.destaque-painkillers-texto {
+    margin: 16px 0 0;
+    color: white;
+    font-family: "lores-12", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-align: left;
+}
+
+.destaque-painkillers-icones {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+    width: 100%;
+    margin-top: 16px;
+    cursor: pointer;
+}
+
+.destaque-painkillers-icones img {
+    display: block;
+    width: 28px;
+    height: 28px;
+}
+
+.paginacao-blog {
+    width: fit-content;
+    margin: 0 auto 70px;
+    padding: 8px 18px;
+    box-sizing: border-box;
+    background: var(--rosa);
+    color: var(--verde);
+    font-family: "lores-12";
+    font-size: clamp(16px, 2.5vw, 22px);
+    line-height: 1;
+    text-align: center;
+    cursor: pointer;
+}
+
+@media (max-width: 700px) {
+    .destaque-ilustra {
+        margin: 40px auto;
+    }
+
+    .destaque-ilustra-caixa {
+        padding: 12px;
+    }
+
+    .painkillers-divisor {
+        margin-bottom: 40px;
+    }
+
+    .destaque-painkillers {
+        margin-bottom: 40px;
+    }
+
+    .destaque-painkillers-caixa {
+        padding: 12px;
+    }
+
+    .destaque-painkillers-logo {
+        width: 90px;
+        height: 90px;
+    }
+
+    .destaque-painkillers-imagem {
+        width: 70%;
+    }
+}
+
+@keyframes girar {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
