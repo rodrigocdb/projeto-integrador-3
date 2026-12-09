@@ -31,11 +31,22 @@ body {
 }
 
 .cartao-perfil {
+    position: relative;
+    isolation: isolate;
     width: min(100%, 380px);
     padding: 40px;
     box-sizing: border-box;
-    background-color: var(--rosa);
+    background-color: transparent;
     text-align: center;
+}
+
+.cartao-perfil::before {
+    content: "";
+    position: absolute;
+    inset: -5px -7px;
+    z-index: -1;
+    background-color: var(--rosa);
+    clip-path: polygon(1% 3%, 96% 0, 100% 5%, 98% 94%, 94% 100%, 4% 97%, 0 93%, 2% 8%);
 }
 
 .cartao-perfil-avatar {
@@ -77,11 +88,22 @@ body {
 }
 
 .cartao-sobre {
+    position: relative;
+    isolation: isolate;
     padding: 40px;
     box-sizing: border-box;
-    background-color: var(--verde);
+    background-color: transparent;
     color: var(--azulescuro);
     text-align: left;
+}
+
+.cartao-sobre::before {
+    content: "";
+    position: absolute;
+    inset: -5px -7px;
+    z-index: -1;
+    background-color: var(--verde);
+    clip-path: polygon(0 4%, 5% 0, 97% 2%, 100% 7%, 98% 96%, 94% 100%, 3% 97%, 0 92%);
 }
 
 .cartao-sobre h2 {
@@ -95,6 +117,8 @@ body {
 }
 
 .cartao-redes {
+    position: relative;
+    isolation: isolate;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -102,15 +126,35 @@ body {
     width: 100%;
     padding: 24px;
     box-sizing: border-box;
+    background-color: transparent;
+}
+
+.cartao-redes::before {
+    content: "";
+    position: absolute;
+    inset: -5px -7px;
+    z-index: -1;
     background-color: var(--azulclaro);
+    clip-path: polygon(3% 0, 96% 3%, 100% 8%, 97% 94%, 93% 100%, 2% 96%, 0 91%, 2% 7%);
 }
 
 .cartao-servicos {
+    position: relative;
+    isolation: isolate;
     padding: 40px;
     box-sizing: border-box;
-    background-color: var(--laranja);
+    background-color: transparent;
     color: white;
     font-family: "lores-12", sans-serif;
+}
+
+.cartao-servicos::before {
+    content: "";
+    position: absolute;
+    inset: -5px -7px;
+    z-index: -1;
+    background-color: var(--laranja);
+    clip-path: polygon(0 7%, 4% 0, 94% 2%, 100% 6%, 98% 95%, 95% 100%, 5% 98%, 1% 93%);
 }
 
 .cartao-servicos h2 {
